@@ -1,2 +1,2 @@
 # RLX
-Scripts for RLXs papers
+Snakemake workflow and scripts for RLX and ARG analysis in environmental microbiomes.
